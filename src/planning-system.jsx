@@ -509,8 +509,8 @@ function Step1({ onComplete, guidance }) {
         <div style={S.divider} />
         <div style={{ display:"flex", alignItems:"center", justifyContent:"space-between", marginBottom:"12px" }}>
           <div style={S.h3}>Objectives ({numObj})</div>
-          <Btn v="ghost" style={{ fontSize:"11px", padding:"5px 12px" }} disabled={objBusy || !objs.some(o => o.text)} onClick={getObjFb}>
-            {objBusy ? "Reviewing..." : "AI Feedback"}
+          <Btn v="primary" style={{ fontSize:"11px", padding:"5px 14px", background:T.accentS, color:T.accent, border:`1px solid ${T.accent}55` }} disabled={objBusy || !objs.some(o => o.text)} onClick={getObjFb}>
+            {objBusy ? "Reviewing..." : "💡 AI Feedback"}
           </Btn>
         </div>
         {objFb && objFb.map((fb,i) => (
